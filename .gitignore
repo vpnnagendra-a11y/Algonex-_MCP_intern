@@ -1,0 +1,24 @@
+# Git Portable Binary (local only)
+git-portable/
+
+# Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE & System Files
+.idea/
+.vscode/
+*.swp
+*.bak
+Thumbs.db
+Desktop.ini
